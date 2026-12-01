@@ -65,8 +65,8 @@
 
 ### 1. Gemini Plus、Gemini Pro、Gemini Ultra 5x 和 Ultra 20x 怎么选？哪个渠道更便宜？
 - **轻度体验**：优先看性价比最高的 **Gemini Plus**；
-- **日常主力**：长文档处理、日常对话与 Google 生态联动选 **Gemini Pro（$19.99/月）** 即可；
-- **重度开发 / 大额配额**：需要高频使用 **Antigravity（反重力）**、更高模型配额或 20TB–30TB 云存储，再按预算对比 **Gemini Ultra 5x（$100/月）** 或 **Gemini Ultra 20x（$200/月）**。
+- **日常主力**：长文档处理、日常对话与 Google 生态联动选 **Gemini Pro** 即可；
+- **重度开发 / 大额配额**：需要高频使用 **Antigravity（反重力）**、更高模型配额或 20TB–30TB 云存储，再按预算对比 **Gemini Ultra 5x** 或 **Gemini Ultra 20x**。
 - 可直接前往 [Gemini 全系会员实时比价页](https://www.openprice.cc/card-products/platform/gemini)，按规格对比全网在售最低价。
 
 ### 2. Gemini 家庭组车位、成品号和个人代充有什么区别？
