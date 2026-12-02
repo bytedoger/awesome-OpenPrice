@@ -1,6 +1,6 @@
 # OpenPrice — Gemini / ChatGPT / Claude / Grok 订阅比价与 AI API 中转站价格监控平台
 
-**OpenPrice**（[www.openprice.cc](https://www.openprice.cc/)）是一个开源的 **AI 订阅比价与 API 中转站价格聚合平台**，实时收录并对比 **Google Gemini（Plus / Pro / Ultra 5x & 20x / 家庭组车位 / Antigravity 反重力）**、**ChatGPT（Go / Plus / Pro / Business）**、**Claude（Pro / Max 5x & 20x / Team）**、**Grok（SuperGrok / Heavy）**、**Cursor**、**Kiro** 等主流 AI 产品的全网卡网渠道底价、App Store 各国官方订阅低价区，以及各大 **AI API 中转站**的综合倍率、缓存命中率与首 Token 延迟。
+[**OpenPrice**](https://www.openprice.cc/)是一个开源的 **AI 订阅比价与 API 中转站价格聚合平台**，实时收录并对比 **Google Gemini（Plus / Pro / Ultra 5x & 20x / 家庭组车位 / Antigravity 反重力）**、**ChatGPT（Go / Plus / Pro / Business）**、**Claude（Pro / Max 5x & 20x / Team）**、**Grok（SuperGrok / Heavy）**、**Cursor**、**Kiro** 等主流 AI 产品的全网卡网渠道底价、App Store 各国官方订阅低价区，以及各大 **AI API 中转站**的综合倍率、缓存命中率与首 Token 延迟。
 
 > OpenPrice 仅提供公开价格信息的客观整理、聚合与比价展示，不销售任何商品，也不参与用户与第三方渠道之间的交易。
 
