@@ -85,6 +85,7 @@
 3. **近 24 小时平均首 Token 延迟（TTFT）与可用性监测**；
 4. **起充门槛、开票与退款政策**。
 - 可在 [Gemini API 中转站比价](https://www.openprice.cc/api-compare/gemini) 或 [全模型 API 比价总榜](https://www.openprice.cc/api-compare) 一页横向对比。
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages over MCP and REST.
 
 ---
 
