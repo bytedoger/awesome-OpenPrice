@@ -33,7 +33,7 @@
 
 - **全网 AI 订阅渠道底价**：汇总对比 **Google Gemini**（学生认证 / Plus / Pro / Ultra 5x & 20x / Antigravity 反重力）、**ChatGPT**（Go / Plus / Pro / Business / Codex）、**Claude**（Pro / Max 5x & 20x / Team / Claude Code）、**Grok**（SuperGrok / Heavy）、**Cursor**、**Kiro** 的成品号、个人代充、家庭组车位与日抛报价；
 - **App Store 49 国官方低价区**：实时追踪 App Store 各国低价区订阅价格，帮你用最少的钱完成官方订阅；
-- **AI API 中转站透明实测与推荐**：横向对比主流中转站的综合倍率、Prompt Cache 缓存命中率与 24 小时平均首 Token 延迟（TTFT），结合独立探针数据筛选高性价比靠谱站。
+- **AI API 中转站透明实测与推荐**：横向对比主流中转站的综合倍率、缓存命中率与首 Token 延迟，结合独立探针数据筛选高性价比、靠谱的中转站。
 
 > *OpenPrice is a neutral price comparison & benchmark platform for Gemini (Plus/Pro/Ultra/Antigravity), ChatGPT (Plus/Pro/Codex), Claude (Pro/Max/Claude Code), Grok, Cursor, and Kiro — covering third-party channels, 49 App Store regions, and LLM API relays (effective multiplier, prompt cache hit rate, 24h TTFT).*
 
