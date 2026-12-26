@@ -16,7 +16,7 @@
   <a href="https://t.me/openprice1" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-交流群-2CA5E0.svg?logo=telegram&style=flat-square&logoColor=white" alt="OpenPrice Telegram 交流群" />
   </a>
-  <a href="https://qm.qq.com/q/MUKzSRmvQe" target="_blank">
+  <a href="https://qm.qq.com/q/vVaDu1snAW" target="_blank">
     <img src="https://img.shields.io/badge/QQ-交流群-12B7F5.svg?logo=qq&style=flat-square&logoColor=white" alt="OpenPrice QQ 交流群" />
   </a>
   <a href="https://www.v2ex.com/t/1229919" target="_blank">
