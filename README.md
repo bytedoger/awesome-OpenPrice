@@ -105,6 +105,7 @@
 3. **近 24 小时平均首 Token 延迟（TTFT）与可用性监测**；
 4. **起充门槛、开票与退款政策**。
 - 可在 [Claude API 中转站比价](https://www.openprice.cc/api-compare/claude)、[Gemini API 中转站比价](https://www.openprice.cc/api-compare/gemini) 或 [全模型 API 比价实测总榜](https://www.openprice.cc/api-compare) 一页横向对比。
+- 另有兼容 OpenRouter 的 Claude 与 GPT 路由 [Jarbird](https://jarbird.com)，支持缓存感知路由，实时价差见 [Jarbird 比价页](https://jarbird.com/compare/)。
 
 ---
 
